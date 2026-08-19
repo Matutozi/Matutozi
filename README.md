@@ -24,7 +24,7 @@ I care about correctness and things that hold up in production, not just demos.
 - IoT and embedded projects that touch real-time data.
 
 ### 📫 How to reach me:
-- Portfolio: [emmanuelsobowale.dev](https://emmanuelsobowale.dev)
+- Portfolio: [emmanuelsobowale.dev](https://emmanelsobowale.dev)
 - Email: [sobowalegz2@gmail.com](mailto:sobowalegz2@gmail.com)
 - LinkedIn: [Emmanuel Sobowale](https://www.linkedin.com/in/emmanuel-sobowale-920990200)
 
