@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Emmanuel Sobowale
 
-I'm a backend and Odoo developer based in Lagos. I build custom ERP modules in Odoo for real estate and hospitality clients, across versions 16 through 19, and I spend the rest of my time on backend systems and side projects I actually ship. I came into this from embedded and IoT, so I'm comfortable moving between software and hardware when a problem needs it.
+I'm a software engineer based in Lagos. Most of my work is Odoo, building custom ERP modules for real estate and hospitality clients across versions 16 through 19, and I spend the rest of my time on backend systems and side projects I actually ship. I came into this from embedded and IoT, so I'm comfortable moving between software and hardware when a problem needs it.
 
 I care about correctness and things that hold up in production, not just demos.
 
@@ -16,6 +16,7 @@ I care about correctness and things that hold up in production, not just demos.
 
 ### 🌱 I'm currently learning:
 - **Go**, and rebuilding a personal project in it.
+- **Systems design**, how to structure services so they stay correct and reliable as they grow.
 - Distributed systems patterns and the tradeoffs that come with reliability at scale.
 
 ### 👯 I'm looking to collaborate on:
