@@ -157,7 +157,6 @@ AC voltage and current monitoring for a power electronics test bench, using LEM 
 - 🎓 Lead, **IEEE Computer Society** Student Branch Chapter, University of Lagos
 - 🤝 Co-lead for Accelerators, **IEEE CS SYP Committee**, and webmaster for the IEEE CS Accelerator
 - 🚀 **TechX Ambassador**, 2026 cohort
-- 🏆 Hackathons: Atlassian Codegeist 2026, #AI4Elections, IEEE CS PeerLink, API Conference Lagos 2026 Developer Challenge
 
 ---
 
