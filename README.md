@@ -23,7 +23,7 @@ I'm a backend engineer in **Lagos, Nigeria**. I build the parts of a system that
 
 I came into software from **electrical and electronics engineering** (B.Eng, University of Lagos), so I'm just as comfortable reading a datasheet for an ESP32 as I am designing an idempotent payment webhook.
 
-- 💼 Backend engineer on an **escrow payments platform** (Node.js)
+- 💼 Architecting and building the backend of an **escrow payments platform** (Node.js)
 - 🧾 About two years building **custom Odoo ERP modules** (v16 to v19) for real estate, hospitality and retail clients
 - 🛡️ Building **[ConsequenceOS](https://github.com/Matutozi/Consequence-OS)**, an open source approval layer for AI agents, in Go
 - 🎓 ALX Software Engineering (Backend specialization) · IEEE Computer Society chapter lead at UNILAG · TechX Ambassador
@@ -50,7 +50,7 @@ flowchart LR
 |---|---|---|
 | **[Consequence-OS](https://github.com/Matutozi/Consequence-OS)** | The core gate, policy engine, signed receipts and audit log | Go |
 | **[Edge Guard](https://github.com/Matutozi/consequenceos-edge-guard)** · [live demo](https://edge-guard-f1314.web.app) | On-device risk checks with Gemini Nano; the brain in the cloud, the conscience on the device | TypeScript |
-| **[Guarded Election Assistant](https://github.com/Matutozi/ai4elections-guarded-assistant)** | An election-body assistant that can't be talked into harm (#AI4Elections) | Python |
+| **[Guarded Election Assistant](https://github.com/Matutozi/ai4elections-guarded-assistant)** | An election-body assistant that can't be talked into harm | Python |
 
 ---
 
@@ -79,7 +79,7 @@ A vertical ERP for cable distributors in Nigeria. Build a quotation on your phon
 <td width="50%" valign="top">
 
 #### 🧩 [Safe Rovo Actions](https://github.com/Matutozi/consequenceos-safe-rovo-actions)
-A Forge app that brings ConsequenceOS to Jira: a Rovo agent plans, triages and delivers work, and every risky step waits for a person and goes on the record. Built for Atlassian Codegeist 2026.
+A Forge app that brings ConsequenceOS to Jira: a Rovo agent plans, triages and delivers work, and every risky step waits for a person and goes on the record.
 
 `TypeScript` `Atlassian Forge` `Rovo agents`
 
@@ -87,7 +87,7 @@ A Forge app that brings ConsequenceOS to Jira: a Rovo agent plans, triages and d
 <td width="50%" valign="top">
 
 #### 🚑 [FirstHour](https://github.com/Matutozi/FirstHour)
-A WhatsApp number bystanders message during a medical emergency. Voice notes in English, Pidgin, Yoruba, Hausa or Igbo become first aid steps, and the nearest responders get the location. Built for the IEEE CS PeerLink Hackathon.
+A WhatsApp number bystanders message during a medical emergency. Voice notes in English, Pidgin, Yoruba, Hausa or Igbo become first aid steps, and the nearest responders get the location.
 
 `Python` `Gemini` `WhatsApp API`
 
