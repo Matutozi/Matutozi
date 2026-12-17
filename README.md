@@ -50,7 +50,6 @@ flowchart LR
 |---|---|---|
 | **[Consequence-OS](https://github.com/Matutozi/Consequence-OS)** | The core gate, policy engine, signed receipts and audit log | Go |
 | **[Edge Guard](https://github.com/Matutozi/consequenceos-edge-guard)** · [live demo](https://edge-guard-f1314.web.app) | On-device risk checks with Gemini Nano; the brain in the cloud, the conscience on the device | TypeScript |
-| **[Safe Rovo Actions](https://github.com/Matutozi/consequenceos-safe-rovo-actions)** | A Forge app that gates Jira Rovo agents (Atlassian Codegeist 2026) | TypeScript, Forge |
 | **[Guarded Election Assistant](https://github.com/Matutozi/ai4elections-guarded-assistant)** | An election-body assistant that can't be talked into harm (#AI4Elections) | Python |
 
 ---
@@ -79,10 +78,10 @@ A vertical ERP for cable distributors in Nigeria. Build a quotation on your phon
 <tr>
 <td width="50%" valign="top">
 
-#### 🗂️ [Burrow](https://github.com/Matutozi/Burrow)
-A Chrome extension for declaring tab bankruptcy without losing anything. It puts away the tabs you're done with and finds any of them again in seconds. Nothing leaves your computer.
+#### 🧩 [Safe Rovo Actions](https://github.com/Matutozi/consequenceos-safe-rovo-actions)
+A Forge app that brings ConsequenceOS to Jira: a Rovo agent plans, triages and delivers work, and every risky step waits for a person and goes on the record. Built for Atlassian Codegeist 2026.
 
-`TypeScript` `Chrome Extensions MV3`
+`TypeScript` `Atlassian Forge` `Rovo agents`
 
 </td>
 <td width="50%" valign="top">
